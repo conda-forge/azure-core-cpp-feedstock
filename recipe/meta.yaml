@@ -1,5 +1,5 @@
-{% set version = "1.16.4" %}
-{% set sha256 = "25f8badf23c66ae82debd95e0d074d6269b276e5fa2ce5d4d3cff38fda9ab8c2" %}
+{% set version = "1.16.5" %}
+{% set sha256 = "058bf5652bc3d70bf0fdb996e5df5296baba60db2ff54572a46c1dbc26ec4d0c" %}
 
 package:
   name: azure-core-cpp
@@ -15,7 +15,7 @@ source:
     - 0002-winhttp-wil-cxx17.patch  # [win]
 
 build:
-  number: 2
+  number: 0
   run_exports:
     - {{ pin_subpackage("azure-core-cpp", max_pin="x.x.x") }}
 
